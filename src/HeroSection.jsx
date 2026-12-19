@@ -331,22 +331,34 @@ export default function HeroSection() {
             }}
           />
 
-          <video
-            ref={videoDesktopRef}
-            src="/packages-hero.mp4"
+          <div
             className="ee-packages-video"
-            autoPlay
-            loop
-            muted
-            playsInline
-            onEnded={(e) => {
-              e.currentTarget.currentTime = 0;
-              e.currentTarget.play().catch(() => {});
-            }}
             style={{
               zIndex: 2,
+              display: "flex",
+              alignItems: "flex-end",
+              justifyContent: "center",
+              gap: "2%",
+              width: "100%",
+              height: "100%",
             }}
-          />
+          >
+            <img
+              src={jarPeriPeri}
+              alt="Peri Peri Makhana Jar"
+              style={{ height: "86%", width: "auto", objectFit: "contain" }}
+            />
+            <img
+              src={pouchPeriPeri}
+              alt="Raw Makhana Pouch"
+              style={{ height: "94%", width: "auto", objectFit: "contain" }}
+            />
+            <img
+              src={jarTangyTomato}
+              alt="Tangy Tomato Makhana Jar"
+              style={{ height: "86%", width: "auto", objectFit: "contain" }}
+            />
+          </div>
         </div>
 
         {/* Headings & CTA Buttons */}
@@ -733,22 +745,34 @@ export default function HeroSection() {
             }}
           />
 
-          <video
-            ref={videoMobileRef}
-            src="/packages-hero.mp4"
+          <div
             className="ee-packages-video"
-            autoPlay
-            loop
-            muted
-            playsInline
-            onEnded={(e) => {
-              e.currentTarget.currentTime = 0;
-              e.currentTarget.play().catch(() => {});
-            }}
             style={{
               zIndex: 2,
+              display: "flex",
+              alignItems: "flex-end",
+              justifyContent: "center",
+              gap: "2%",
+              width: "100%",
+              height: "100%",
             }}
-          />
+          >
+            <img
+              src={jarPeriPeri}
+              alt="Peri Peri Makhana Jar"
+              style={{ height: "86%", width: "auto", objectFit: "contain" }}
+            />
+            <img
+              src={pouchPeriPeri}
+              alt="Raw Makhana Pouch"
+              style={{ height: "94%", width: "auto", objectFit: "contain" }}
+            />
+            <img
+              src={jarTangyTomato}
+              alt="Tangy Tomato Makhana Jar"
+              style={{ height: "86%", width: "auto", objectFit: "contain" }}
+            />
+          </div>
         </div>
 
         {/* ── Continuous Horizontal Flowing Advertisement / Highlights Ticker (Mobile) ── */}
